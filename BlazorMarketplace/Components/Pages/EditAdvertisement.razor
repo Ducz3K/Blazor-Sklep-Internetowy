@@ -1,0 +1,90 @@
+@page "/edit/{Id:int}"
+@using Microsoft.AspNetCore.Components.Forms
+@using BlazorMarketplace.Data
+@inject AdvertisementService AdvertisementService
+@inject NavigationManager NavigationManager
+@rendermode InteractiveServer
+
+<PageTitle>Edytuj ogłoszenie</PageTitle>
+
+<h3>Edytuj ogłoszenie</h3>
+
+@if (advertisement == null)
+{
+    <p>Ładowanie...</p>
+}
+else
+{
+    <EditForm Model="advertisement"
+              OnValidSubmit="Save"
+              FormName="EditAdvertisementForm">
+
+        <DataAnnotationsValidator />
+        <ValidationSummary class="text-danger" />
+
+        <div class="mb-3">
+            <label class="form-label">Tytuł</label>
+            <InputText class="form-control"
+                       @bind-Value="advertisement.Title" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Opis</label>
+            <InputTextArea class="form-control"
+                           @bind-Value="advertisement.Description" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Cena</label>
+            <InputNumber class="form-control"
+                         @bind-Value="advertisement.Price" />
+        </div>
+
+        <button type="submit"
+                class="btn btn-success"
+                disabled="@isSaving">
+            @(isSaving ? "Zapisywanie..." : "Zapisz zmiany")
+        </button>
+
+        <button type="button"
+                class="btn btn-secondary ms-2"
+                @onclick="Cancel">
+            Anuluj
+        </button>
+    </EditForm>
+}
+
+@code {
+    [Parameter] public int Id { get; set; }
+
+    private Advertisement? advertisement;
+    private bool isSaving = false;
+
+    protected override async Task OnInitializedAsync()
+    {
+        advertisement = await AdvertisementService.GetByIdAsync(Id);
+    }
+
+    private async Task Save()
+    {
+        if (isSaving || advertisement is null)
+            return;
+
+        isSaving = true;
+
+        try
+        {
+            await AdvertisementService.UpdateAsync(advertisement);
+            NavigationManager.NavigateTo("/");
+        }
+        finally
+        {
+            isSaving = false;
+        }
+    }
+
+    private void Cancel()
+    {
+        NavigationManager.NavigateTo("/");
+    }
+}

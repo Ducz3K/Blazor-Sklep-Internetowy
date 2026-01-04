@@ -1,0 +1,83 @@
+﻿@page "/add-advertisement"
+@using BlazorMarketplace.Data
+@inject AdvertisementService AdvertisementService
+@inject NavigationManager NavigationManager
+@rendermode InteractiveServer
+
+<PageTitle>Dodaj ogłoszenie - Marketplace</PageTitle>
+
+<div class="container">
+    <h1>Dodaj nowe ogłoszenie</h1>
+
+    <div class="row">
+        <div class="col-md-6">
+            <EditForm Model="@advertisement"
+                      OnValidSubmit="HandleValidSubmit"
+                      FormName="AddAdvertisementForm">
+
+                <DataAnnotationsValidator />
+                <ValidationSummary class="text-danger" />
+
+                <div class="mb-3">
+                    <label for="title" class="form-label">Tytuł</label>
+                    <InputText id="title"
+                               @bind-Value="advertisement.Title"
+                               class="form-control" />
+                    <ValidationMessage For="@(() => advertisement.Title)" class="text-danger" />
+                </div>
+
+                <div class="mb-3">
+                    <label for="description" class="form-label">Opis</label>
+                    <InputTextArea id="description"
+                                   @bind-Value="advertisement.Description"
+                                   class="form-control"
+                                   rows="5" />
+                    <ValidationMessage For="@(() => advertisement.Description)" class="text-danger" />
+                </div>
+
+                <div class="mb-3">
+                    <label for="price" class="form-label">Cena</label>
+                    <div class="input-group">
+                        <InputNumber id="price"
+                                     @bind-Value="advertisement.Price"
+                                     class="form-control" />
+                        <span class="input-group-text">PLN</span>
+                    </div>
+                    <ValidationMessage For="@(() => advertisement.Price)" class="text-danger" />
+                </div>
+
+                <div class="mb-3">
+                    <button type="submit"
+                            class="btn btn-primary me-2"
+                            disabled="@isSubmitting">
+                        @(isSubmitting ? "Zapisywanie..." : "Dodaj ogłoszenie")
+                    </button>
+                    <a href="/" class="btn btn-secondary">Anuluj</a>
+                </div>
+            </EditForm>
+        </div>
+    </div>
+</div>
+
+@code {
+    private Advertisement advertisement = new();
+    private bool isSubmitting = false;
+
+    private async Task HandleValidSubmit()
+    {
+        if (isSubmitting)
+            return;
+
+        isSubmitting = true;
+
+        try
+        {
+            await AdvertisementService.AddAsync(advertisement);
+            NavigationManager.NavigateTo("/");
+        }
+        finally
+        {
+            isSubmitting = false;
+        }
+    }
+}

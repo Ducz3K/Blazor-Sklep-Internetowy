@@ -1,0 +1,229 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|c:\\users\\przemek\\source\\repos\\blazormarketplace\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|solutionrelative:components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|c:\\users\\przemek\\source\\repos\\blazormarketplace\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|solutionrelative:components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|c:\\users\\przemek\\source\\repos\\blazormarketplace\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|solutionrelative:components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|c:\\users\\przemek\\source\\repos\\blazormarketplace\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|solutionrelative:components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|c:\\users\\przemek\\source\\repos\\blazormarketplace\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|c:\\users\\przemek\\source\\repos\\blazormarketplace\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|c:\\users\\przemek\\source\\repos\\blazormarketplace\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|solutionrelative:wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|c:\\users\\przemek\\source\\repos\\blazormarketplace\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|solutionrelative:components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|c:\\users\\przemek\\source\\repos\\blazormarketplace\\components\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|solutionrelative:components\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|c:\\users\\przemek\\source\\repos\\blazormarketplace\\components\\pages\\addadvertisement.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|solutionrelative:components\\pages\\addadvertisement.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|c:\\users\\przemek\\source\\repos\\blazormarketplace\\data\\advertisementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|solutionrelative:data\\advertisementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|c:\\users\\przemek\\source\\repos\\blazormarketplace\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|c:\\users\\przemek\\source\\repos\\blazormarketplace\\data\\advertisement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D17EA5D-75F1-44DB-862B-581E6D44AB6C}|BlazorMarketplace.csproj|solutionrelative:data\\advertisement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "Components\\Routes.razor",
+              "ToolTip": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Components\\Routes.razor",
+              "RelativeToolTip": "Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-11T09:52:11.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Components\\App.razor",
+              "RelativeDocumentMoniker": "Components\\App.razor",
+              "ToolTip": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Components\\App.razor",
+              "RelativeToolTip": "Components\\App.razor",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-11T09:51:43.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "app.css",
+              "DocumentMoniker": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\wwwroot\\app.css",
+              "RelativeDocumentMoniker": "wwwroot\\app.css",
+              "ToolTip": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\wwwroot\\app.css",
+              "RelativeToolTip": "wwwroot\\app.css",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-05-11T09:51:55.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainLayout.razor.css",
+              "DocumentMoniker": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Components\\Layout\\MainLayout.razor.css",
+              "RelativeDocumentMoniker": "Components\\Layout\\MainLayout.razor.css",
+              "ToolTip": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Components\\Layout\\MainLayout.razor.css",
+              "RelativeToolTip": "Components\\Layout\\MainLayout.razor.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-05-11T09:51:21.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-11T09:49:00.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-11T09:17:59.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddAdvertisement.razor",
+              "DocumentMoniker": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Components\\Pages\\AddAdvertisement.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\AddAdvertisement.razor",
+              "ToolTip": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Components\\Pages\\AddAdvertisement.razor",
+              "RelativeToolTip": "Components\\Pages\\AddAdvertisement.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-11T09:17:05.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-11T09:16:05.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdvertisementService.cs",
+              "DocumentMoniker": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Data\\AdvertisementService.cs",
+              "RelativeDocumentMoniker": "Data\\AdvertisementService.cs",
+              "ToolTip": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Data\\AdvertisementService.cs",
+              "RelativeToolTip": "Data\\AdvertisementService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T09:15:05.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-11T09:14:33.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwBAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T09:13:52.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T09:12:36.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Advertisement.cs",
+              "DocumentMoniker": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Data\\Advertisement.cs",
+              "RelativeDocumentMoniker": "Data\\Advertisement.cs",
+              "ToolTip": "C:\\Users\\Przemek\\source\\repos\\BlazorMarketplace\\Data\\Advertisement.cs",
+              "RelativeToolTip": "Data\\Advertisement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T09:07:47.924Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

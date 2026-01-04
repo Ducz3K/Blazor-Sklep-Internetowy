@@ -1,0 +1,76 @@
+﻿@page "/"
+@rendermode InteractiveServer
+@inject AdvertisementService AdvertisementService
+
+<h3>Ogłoszenia</h3>
+
+<div class="mb-3 d-flex gap-2">
+    <input class="form-control"
+           placeholder="Wyszukaj ogłoszenie..."
+           @bind="searchQuery"
+           @bind:event="oninput" />
+
+    <button class="btn btn-primary"
+            @onclick="Search">
+        Szukaj
+    </button>
+
+    <a href="/add-advertisement"
+       class="btn btn-success">
+        Dodaj ogłoszenie
+    </a>
+</div>
+
+@if (advertisements == null)
+{
+    <p>Ładowanie...</p>
+}
+else if (!advertisements.Any())
+{
+    <p class="text-muted">Brak wyników</p>
+}
+else
+{
+    @foreach (var ad in advertisements)
+    {
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5 class="card-title">@ad.Title</h5>
+                <p class="card-text">@ad.Description</p>
+                <p><strong>Cena:</strong> @ad.Price zł</p>
+
+                <a class="btn btn-warning btn-sm me-2"
+                   href="@($"/edit/{ad.Id}")">
+                    Edytuj
+                </a>
+
+                <button class="btn btn-danger btn-sm"
+                        @onclick="async () => await Delete(ad.Id)">
+                    Usuń
+                </button>
+            </div>
+        </div>
+    }
+}
+
+@code {
+    private List<Advertisement> advertisements = new();
+    private string searchQuery = string.Empty;
+
+    protected override async Task OnInitializedAsync()
+    {
+        advertisements = await AdvertisementService.GetAdvertisementsAsync();
+    }
+
+    private async Task Search()
+    {
+        Console.WriteLine($"SEARCH: '{searchQuery}'");
+        advertisements = await AdvertisementService.SearchAsync(searchQuery);
+    }
+
+    private async Task Delete(int id)
+    {
+        await AdvertisementService.DeleteAsync(id);
+        advertisements = await AdvertisementService.GetAdvertisementsAsync();
+    }
+}

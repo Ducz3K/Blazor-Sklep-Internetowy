@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "mri4rJYRX9rh/AyTpz97YkSPoquClOWMeJcDFS30k+w=",
+  "Source": "BlazorMarketplace",
+  "BasePath": "_content/BlazorMarketplace",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "BlazorMarketplace\\wwwroot",
+      "Source": "BlazorMarketplace",
+      "ContentRoot": "C:\\Users\\lukas\\Desktop\\BlazorMarketplace\\BlazorMarketplace\\wwwroot\\",
+      "BasePath": "_content/BlazorMarketplace",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\lukas\\Desktop\\BlazorMarketplace\\BlazorMarketplace\\obj\\Debug\\net8.0\\scopedcss\\bundle\\BlazorMarketplace.styles.css",
+      "SourceId": "BlazorMarketplace",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\Users\\lukas\\Desktop\\BlazorMarketplace\\BlazorMarketplace\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
+      "BasePath": "_content/BlazorMarketplace",
+      "RelativePath": "BlazorMarketplace.styles.css",
+      "AssetKind": "All",
+      "AssetMode": "CurrentProject",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ApplicationBundle",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\lukas\\Desktop\\BlazorMarketplace\\BlazorMarketplace\\obj\\Debug\\net8.0\\scopedcss\\bundle\\BlazorMarketplace.styles.css"
+    },
+    {
+      "Identity": "C:\\Users\\lukas\\Desktop\\BlazorMarketplace\\BlazorMarketplace\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\BlazorMarketplace.bundle.scp.css",
+      "SourceId": "BlazorMarketplace",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\Users\\lukas\\Desktop\\BlazorMarketplace\\BlazorMarketplace\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
+      "BasePath": "_content/BlazorMarketplace",
+      "RelativePath": "BlazorMarketplace.bundle.scp.css",
+      "AssetKind": "All",
+      "AssetMode": "Reference",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ProjectBundle",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\lukas\\Desktop\\BlazorMarketplace\\BlazorMarketplace\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\BlazorMarketplace.bundle.scp.css"
+    },
+    {
+      "Identity": "C:\\Users\\lukas\\Desktop\\BlazorMarketplace\\BlazorMarketplace\\wwwroot\\app.css",
+      "SourceId": "BlazorMarketplace",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\lukas\\Desktop\\BlazorMarketplace\\BlazorMarketplace\\wwwroot\\",
+      "BasePath": "_content/BlazorMarketplace",
+      "RelativePath": "app.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\app.css"
+    }
+  ]
+}
